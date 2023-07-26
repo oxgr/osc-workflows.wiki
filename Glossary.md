@@ -1,11 +1,11 @@
-### OSC
+## OSC
 At its core, OSC is simply a protocol that determines how devices package, send, and receive data. 
 
 - Messages are sent to devices using their IP address.
 - Messages are further divided into OSC addresses. 
 - Messages can be of different types (text, number) and the handling of types is usually determined by the implementation you choose for your device.
 
-### IP address
+## IP address
 A networking address that identifies devices in a local network. On Linux machines, this can usually be found by running `hostname -I` into a terminal. 
 
 Example:
