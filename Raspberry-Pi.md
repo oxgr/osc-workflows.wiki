@@ -46,3 +46,6 @@ Set up a network with *GPIO in*, *range*, *osc*, and *udp out*. The *range* is o
 
 - *udp out* - set the port and IP address of the receving device.
 <img width="633" alt="6-udp" src="https://github.com/oxgr/osc-workflows/assets/75142042/e758dc7c-3c65-4dc9-941c-1814c89e6ad7">
+To monitor the values coming at any point, add a *debug* node and see the values coming in by clicking on the bug icon on the top-right.
+
+Now you should be good to go!
