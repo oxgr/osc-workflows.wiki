@@ -18,19 +18,19 @@ Follow instructions [here](https://nodered.org/docs/getting-started/raspberrypi)
 To edit the network, open a browser on the Pi or another device connected to the same network and navigate to `http://<ip>:1880`, where `<ip>` is the Pi's IP address i.e. `http://192.168.0.10:1880`
 
 ### Send 
-Set up a network with *GPIO in*, *range*, *osc*, and *udp out*.
+Set up a network with *GPIO in*, *range*, *osc*, and *udp out*. The *range* is optional, but standarding value ranges makes it easier for the receiving end.
+
 
 ```mermaid
 graph LR;
 	gpio(GPIO in)
+	range(range)
+	osc(osc)
 	udp(udp out)
 	gpio-->range-->osc-->udp
 ```
 
-*GPIO in* - Set to relevant pin.
-
-*range* - normalize the input range to 0-1. This is optional, but standarding value ranges makes it easier for the receiving end.
-
-*osc* - set the path to the OSC message.
-
-*udp out* - set the port and IP address of the receving device.
+- *GPIO in* - set the relevant pin.
+- *range* - set the input range to incoming values and output range to 0-1. 
+- *osc* - set the path to the OSC message.
+- *udp out* - set the port and IP address of the receving device.
