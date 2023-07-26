@@ -20,6 +20,13 @@ To edit the network, open a browser on the Pi or another device connected to the
 ### Send 
 Set up a network with *GPIO in*, *range*, *osc*, and *udp out*.
 
+```mermaid
+graph LR;
+	gpio(GPIO in)
+	udp(udp out)
+	gpio-->range-->osc-->udp
+```
+
 *GPIO in* - Set to relevant pin.
 
 *range* - normalize the input range to 0-1. This is optional, but standarding value ranges makes it easier for the receiving end.
