@@ -22,7 +22,7 @@ To edit the network, open a browser on the Pi or another device connected to the
 #### OSC
 An external OSC node needs to be installed to be able to encode/decode OSC messages.
 
-Open the sidebar and navigate to the *command palette*.
+Open the sidebar and click on *Manage palette*.
 
 <img width="327" alt="1-1-sidebar" src="https://github.com/oxgr/osc-workflows/assets/75142042/3cf86ebd-dfa4-471e-853c-177f14b26a10">
 
