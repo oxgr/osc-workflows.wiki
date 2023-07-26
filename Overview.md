@@ -1,4 +1,5 @@
-# OSC Workflows
+# Overview
+
 This document outlines different ways to connect devices using the Open Sound Control (OSC) protocol.
 
 ## Preparation
@@ -43,7 +44,7 @@ Follow instructions [here](https://support.microsoft.com/en-us/windows/find-your
 ### 4. Set up OSC implentations
 Follow these guides for your specific devices/programs.
 - [Raspberry Pi](#raspberry-pi)
-- [Touchdesigner](touchdesigner.md)
+- [Touchdesigner](Touchdesigner.md)
 
 
 ### 5. Test
