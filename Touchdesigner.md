@@ -1,4 +1,4 @@
-Dealing with OSC in Touchdesigner really only uses two CHOPs, **OSC In** and **OSC out**.
+Dealing with OSC in Touchdesigner really only uses two CHOPs, **OSC In** and **OSC Out**.
 
 To set this up, follow this simple [video guide](https://www.youtube.com/watch?v=-eAhIG84R-g).
 

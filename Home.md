@@ -21,7 +21,10 @@ Follow these guides for your OS:
 - [macOS](https://support.apple.com/en-my/guide/mac-help/mchlp2718/mac)
 - [Windows](https://pureinfotech.com/set-static-ip-address-windows-10/)
 
-For simplicity's sake, take note of your current IP address and use the same one as your static IP. Though, you can change the final number to something of your choice in the range of **0-255**.
+To choose a new address:
+1. Take note of your current IP address
+2. Keep the first three numbers
+3. Change the final number to something of your choice in the range of **1-255**.
 
 ### Find IP addresses
 If you didn't manually set an IP address, open a terminal/command prompt and run the command for the associated operating system.
@@ -50,12 +53,12 @@ Follow these guides for your specific devices/programs.
 - [Touchdesigner](Touchdesigner)
 
 ## Alternatives
-While OSC is deeply powerful, sometimes you need other tools for the job.
+While OSC is useful for many cases, sometimes you need other tools for the job.
 
 ### MQTT
 A messaging protocol with a similar address/message structure.
 - higher latency
-- lower message frequency
+- lower message bandwidth
 - better energy efficiency
 - requires a separate server running
 - good for IoT devices running on battery power
