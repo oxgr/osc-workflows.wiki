@@ -1,7 +1,3 @@
-# Overview
-
-This document outlines different ways to connect devices using the Open Sound Control (OSC) protocol.
-
 ## Preparation
 Before you get started, determine the proper context for this implementation. Ask questions such as:
 - What devices need to be connected?
