@@ -9,15 +9,22 @@ Before you get started, determine the proper context for this implementation. As
 ### Connect devices
 Make sure all devices are connected to the same network, either wirelessly or through an ethernet cable, **ideally to a single router**. Simplifying the network will save on possible networking drama.
 
-### Set static IP addresses (optional)
+### Set static IP addresses (optional, but recommended)
 When devices connect to a router, the router usually assigns them an [IP address](Glossary#ip-address) based on what open slots it has available. Think air traffic controllers assigning runways to airplanes. This process is known as DHCP.
 
 However, the router can change IP addresses on a whim if it deems it necessary. Usually, this doesn't make much of a difference. 
 
 When dealing with OSC, these changes can make it hard for our devices to find each other. To avoid this, we set a **static IP address**, one that the router knows to never change.
 
+Follow these guides for your OS:
+- [Raspberry Pi (Raspbian)](https://raspberrypi-guide.github.io/networking/set-up-static-ip-address)
+- [macOS](https://support.apple.com/en-my/guide/mac-help/mchlp2718/mac)
+- [Windows](https://pureinfotech.com/set-static-ip-address-windows-10/)
+
+For simplicity's sake, take note of your current IP address and use the same one as your static IP. Though, you can change the final number to something of your choice in the range of **0-255**.
+
 ### Find IP addresses
-Open a terminal/command prompt and run the command for the associated operating system.
+If you didn't manually set an IP address, open a terminal/command prompt and run the command for the associated operating system.
 
 #### Linux
 ```shell
@@ -37,24 +44,18 @@ ipconfig getifaddr en1
 #### Windows
 Follow instructions [here](https://support.microsoft.com/en-us/windows/find-your-ip-address-in-windows-f21a9bbc-c582-55cd-35e0-73431160a1b9#Category=Windows_10).
 
-### Set up OSC implentations
+### Set up OSC implementations
 Follow these guides for your specific devices/programs.
-- [Raspberry Pi](#raspberry-pi)
-- [Touchdesigner](Touchdesigner.md)
-
-
-### Test
-- cli tools
-
-
-
+- [Raspberry Pi](Raspberry-Pi)
+- [Touchdesigner](Touchdesigner)
 
 ## Alternatives
-- MQTT
-	- similar address/message structure
-	- higher latency
-	- lower message frequency
-	- better energy efficiency
-	- requires a separate server running
-	- good for IoT devices running on battery power
+While OSC is deeply powerful, sometimes you need other tools for the job.
 
+### MQTT
+A messaging protocol with a similar address/message structure.
+- higher latency
+- lower message frequency
+- better energy efficiency
+- requires a separate server running
+- good for IoT devices running on battery power
