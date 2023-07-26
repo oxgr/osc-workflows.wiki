@@ -1,3 +1,3 @@
-link to [new page](wiki/new-page)
+link to [new page](new-page)
 
 wiki link [[new-page]]
